@@ -1,14 +1,14 @@
-# PLA simulation
-### Perceptron Learning Algorithm    
-</br>
-</br>
-Abstract    
--------------------------    
-This small program simulate the bank operation. We assume there're three factor which would effect the bank to give the credit. At the meantime, the bank collect the 30 custom's data. This program would get the result first. Next, we use .csv data to train the perceptron module. At last, we give the user chance to test the trained module.    
-</br>
-</br>
-Data Limit    
--------------------------    
-* The year is the custom's age which is in the range between 20 and 60
-* The salary is in the range between 10000 and 110000
-* The gender has two type of data (male and female). Male is 1 and female is -1
+# Homework1    
+This site show the answer written by me. I didn't garentee the answer is absolutely right.
+However, some answer had been refered to the other site.     
+
+Pocket Algorithm
+---------------------------
+In the pocket.py, there're two function which both implement the pocket algorithm. The first
+is written by me. The other one is another solution. For the first one, it tends to revise
+the front data since it's rather hard to reach the back data. On the other hand, the below one
+would revise the index to the front until it reach the last one. So it might adapt to the 
+extensive data range.    
+After the testing, the front method would lead to the least error rate at the homework 18.
+But the another one would get the higher score. Hence, the first way somewhat improve
+the error rate problem.    
