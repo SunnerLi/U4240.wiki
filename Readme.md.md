@@ -10,3 +10,6 @@ dpkg -i cuda<tab>
 ```
 dpkg -r cuda<tab>
 ```
+Link     
+------------------------
+(google ref)[https://github.com/tensorflow/tensorflow/tree/r0.11/tensorflow/models/embedding]    
