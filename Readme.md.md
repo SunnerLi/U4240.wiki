@@ -10,4 +10,4 @@ Usage
     
 Create your own file    
 --------------------    
-You should follow the format. Each row represent one point, and seperated by a space. 
+You should follow the format. Each row represent one point, and seperated by a space. At last, you should add a extra new line symbol as usual.    
