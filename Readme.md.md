@@ -1,9 +1,13 @@
-# Load(Bank) Approval problem
+# Linear Regression    
 
-<p align="center">
-  <img src="https://github.com/SunnerLi/U4240/Bank_approval/img.png"/>
-</p> 
-
-Abstract
-------------------------
-The problem is referred by the ppt of the machine learning class. Moreover, it's a classical problem in ML. I solve the problem by Tensorflow package. The structure is 2-hidden layer perceptron. The loss function is measure by sigmoid cross entropy, and use SGD to optimize the parameter. The result is shown above.
+Usage
+--------------------    
+1. choose a points file you want to train    
+2. open the file, and calculate the number of row    
+3. revise the pointFileName in the python file    
+4. revise N with the result of step 2    
+5. run    
+<br\>
+Create your own file    
+--------------------    
+You should follow the format. Each row represent one point, and seperated by a space. 
