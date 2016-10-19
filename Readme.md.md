@@ -7,7 +7,6 @@ Usage
 3. revise the pointFileName in the python file    
 4. revise N with the result of step 2    
 5. run      
-<br\>    
 Create your own file    
 --------------------    
 You should follow the format. Each row represent one point, and seperated by a space. 
