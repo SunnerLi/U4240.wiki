@@ -30,5 +30,11 @@ print model.cosSim("is", "were")
 ```
 
 <br/>
+## Dataset
+```terminal
+sudo reboot
+```
+
+<br/>
 ## References
 - Pennington, J., Socher, R., & Manning, C. D. (2014). [Glove: Global vectors for word representation](http://nlp.stanford.edu/pubs/glove.pdf). Proceedings of the Empiricial Methods in Natural Language Processing (EMNLP 2014), 12, 1532-1543.
