@@ -4,22 +4,14 @@
 This is the revision edition about the gloVe model, which is clone from [here](https://github.com/GradySimon/tensorflow-glove). The origin repository didn't have save function. Moreover, my computer cannot train the whole corpus instantly. As the result, this program provide the additional functions.    
 
 ## Usage
-After the statistic, you can reboot the computer. This indirect change can release the memory, and reduce the loading of the computer. 
+After the statistic, you can reboot the computer. This indirect change can release the memory, and reduce the loading of the computer.     
 Statistic:
 
 ```python
->>> import tf_glove
->>> model = tf_glove.GloVeModel(embedding_size=300, context_size=10)
->>> model.fit_to_corpus(corpus)
->>> model.train(num_epochs=100)
->>> model.embedding_for("reddit")
-array([ 0.77469945,  0.06020461,
-        0.37193006, -0.44537717,
-        ...
-        0.29987332, -0.12688215,], dtype=float32)
->>> model.generate_tsne()
+model = tg.GloVeModel(embedding_size=80, context_size=100, max_vocab_size=100000)
+model.fit_to_corpus([open('text10', 'r').read().split()], split=True)
+model.buils_matrix()
 ```
-![t-SNE visualization](https://cloud.githubusercontent.com/assets/1183957/11329891/f1682f8e-9156-11e5-8462-33ba46bfb16c.png)
 
 For a more complete introduction, see the [Getting Started notebook](https://github.com/GradySimon/tf-glove/blob/master/Getting%20Started.ipynb).
 
