@@ -1,9 +1,7 @@
-# tf-glove
+# Word Embedded (GloVe)
 
-##  What is this?
-This is an implementation of [GloVe](http://nlp.stanford.edu/projects/glove/) (Global Vectors for Word Representation), a model for learning vector representations of words. The model was originally developed by Jeffery Pennington, Richard Socher, and Christopher Manning.
-
-This is my implementation of their model in [TensorFlow](http://www.tensorflow.org/), a "library for numerical computation using data flow graphs" by Google.
+##  Abstract    
+This is the revision edition about the gloVe model, which is clone from [here](https://github.com/SunnerLi/U4240/wiki/Readme.md/_edit)
 
 ## How do I use it?
 
