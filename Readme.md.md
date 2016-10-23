@@ -1,7 +1,7 @@
 # Word Embedded (GloVe)
 
 ##  Abstract    
-This is the revision edition about the gloVe model, which is clone from [here](https://github.com/SunnerLi/U4240/wiki/Readme.md/_edit)
+This is the revision edition about the gloVe model, which is clone from [here](https://github.com/GradySimon/tensorflow-glove). The origin repository didn't have save function. Moreover, my computer cannot train the whole corpus instantly. As the result, this program provide the additional functions.    
 
 ## How do I use it?
 
