@@ -32,7 +32,8 @@ print model.cosSim("is", "were")
 <br/>
 ## Dataset
 ```terminal
-sudo reboot
+wget http://mattmahoney.net/dc/text8.zip -O text8.zip
+unzip text8.zip
 ```
 
 <br/>
