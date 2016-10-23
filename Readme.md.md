@@ -2,7 +2,7 @@
 
 ##  Abstract    
 This is the revision edition about the gloVe model, which is clone from [here](https://github.com/GradySimon/tensorflow-glove). The origin repository didn't have save function. Moreover, my computer cannot train the whole corpus instantly. As the result, this program provide the additional functions.    
-
+<br/>
 ## Usage
 After the statistic, you can reboot the computer. This indirect change can release the memory, and reduce the loading of the computer.     
 <br/>
@@ -29,7 +29,7 @@ model.load("model.pkl")
 print model.cosSim("is", "were")
 ```
 
-
+<br/>
 ## References
 - Pennington, J., Socher, R., & Manning, C. D. (2014). [Glove: Global vectors for word representation](http://nlp.stanford.edu/pubs/glove.pdf). Proceedings of the Empiricial Methods in Natural Language Processing (EMNLP 2014), 12, 1532-1543.
 - [stanfordnlp/GloVe](https://github.com/stanfordnlp/GloVe) - Pennington, Socher, and Manning's C implementation of the model
