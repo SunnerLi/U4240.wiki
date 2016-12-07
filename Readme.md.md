@@ -8,3 +8,8 @@ The record about my learning path
 introduction
 -----------------
 This project contain the whole homework and code that I had done in this class. Since the coursera platform closed the video and homework in the summer of 2016, I cannot participate this course in the coursera platform and get the more formal evidence.    
+In this project, there is not only implementation of machine learning but also some code and research of deep learning.     
+
+Thanks
+------------------
+Thanks for professor Tai that allow me to go to participate part of the ADL class in national taiwan university.     <br/>
