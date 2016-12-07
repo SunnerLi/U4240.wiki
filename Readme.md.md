@@ -13,4 +13,4 @@ In this project, there is not only implementation of machine learning but also s
 
 Thanks
 ------------------
-Thanks for professor Tai that allow me to go to participate part of the ADL class in national taiwan university.     <br/>
+Thanks for professor that allow me to go to participate part of the ADL class in national taiwan university.     <br/>
