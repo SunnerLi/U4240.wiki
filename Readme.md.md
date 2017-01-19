@@ -1,5 +1,5 @@
 # U4240 - Machine Learning Foundation
-[![Packagist](https://img.shields.io/badge/Study period-2016.09 ~ 2017.01-brightgreen.svg)]()
+[![Packagist](https://img.shields.io/badge/Study period-2016.09 ~ 2016.12-brightgreen.svg)]()
 [![Packagist](https://img.shields.io/badge/Progress-Finish-red.svg)]()</br>   
 The record about my learning path    
 <p align="center">
