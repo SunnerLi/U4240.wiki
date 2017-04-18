@@ -1,7 +1,7 @@
 # U4240 - Machine Learning Foundation
 ### The record about my learning path in machine learning   
-[![Packagist](https://img.shields.io/badge/Study period-2016.09  2016.12-red.svg)]()
-
+[![Packagist](https://img.shields.io/badge/Study period-2016.09  2016.12-brightgreen.svg)]()
+[![Packagist](https://img.shields.io/badge/Study-2016.09  2016.12-red.svg)]()</br>   
 [![Packagist](https://img.shields.io/badge/Progress-Finish-red.svg)]()</br>   
 <p align="center">
   <img src="https://d3f1iyfxxz8i1e.cloudfront.net/courses/course_image/d3f9af7d336a.png" />
